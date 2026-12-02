@@ -92,8 +92,10 @@ cv:
     Skills:
       - name: 编程与开发工具
         keywords: "MATLAB, C++, CMake, C#, Python, Git"
-      - name: 仿真软件
-        keywords: "Zemax OpticStudio, ZOS-API, VirtualLab Fusion"
+      - name: 仿真与设计软件
+        keywords: "Zemax OpticStudio, ZOS-API, VirtualLab Fusion, SolidWorks"
+      - name: AI辅助工程工作流
+        keywords: "由AI智能体通过API调用Zemax OpticStudio进行光学仿真、调用SolidWorks进行建模，以及基于Python的加工误差多体运动学仿真"
       - name: 实验与工程工具
         keywords: "超精密金刚石车床, 光学轮廓仪（LUPHOScan）, 白光干涉仪, 激光干涉仪, 共聚焦显微镜, 工业相机, 运动平台, 压电陶瓷位移器"
       - name: 技术写作

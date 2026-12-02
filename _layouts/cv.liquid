@@ -3,7 +3,7 @@ layout: default
 ---
 {% comment %}
   Local override of the al_folio_core `cv` layout (registered in .al-folio-overrides.yml). The only change: it prints `page._styles` the way the `page` layout does,
-  so the CV page can carry a page-only style (see _pages/cv.md). The rest is the gem's file, unchanged.
+  so the CV page can carry a page-only style (see _pages/cv.md), relabels "Phone" as "Phone/WeChat" on the English CV, and adds the zh-CN branch.
 {% endcomment %}
 {% if page._styles %}
   <!-- Page style -->
@@ -16,7 +16,9 @@ layout: default
 {% if page.lang == 'zh-CN' %}
   {% include cv_zh/render.liquid %} {% comment %} zh spike: Chinese CV renderer {% endcomment %}
 {% elsif site.plugins contains 'al_folio_cv' and cv_feature_enabled %}
-  {% al_folio_cv_render %}
+  {% comment %} The plugin's template hard-codes the "Phone" label; it is relabelled here instead of overriding the whole template. {% endcomment %}
+  {% capture cv_html %}{% al_folio_cv_render %}{% endcapture %}
+  {{ cv_html | replace: '<b>Phone</b>', '<b>Phone/WeChat</b>' }}
 {% else %}
   <div class="post">
     <header class="post-header">

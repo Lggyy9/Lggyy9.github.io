@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an M.Eng. student in Instrument Science and Technology at Tianjin University (expected graduation: Jun. 2028), advised by Prof. Xiaodong Zhang. I received my B.Eng. in Measurement and Control Technology and Instruments from Tianjin University in 2025.
+I am an M.Eng. student in Instrument Science and Technology at Tianjin University (expected graduation: Jun. 2028), advised by Prof. Xiaodong Zhang. I received my B.Eng. from the School of Precision Instrument and Opto-electronics Engineering, Tianjin University, in 2025.
 
 My previous work has focused on measurement-driven error diagnosis and closed-loop compensation in ultraprecision optical manufacturing. I aim to generalize this framework to advanced manufacturing and intelligent inspection by integrating in-situ metrology, physical process modeling, adaptive control, and agent-enabled engineering automation.
 

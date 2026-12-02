@@ -99,8 +99,10 @@ cv:
     Skills:
       - name: Programming and development tools
         keywords: "MATLAB, C++, CMake, C#, Python, Git"
-      - name: Simulation software
-        keywords: "Zemax OpticStudio, ZOS-API, VirtualLab Fusion"
+      - name: Simulation and design software
+        keywords: "Zemax OpticStudio, ZOS-API, VirtualLab Fusion, SolidWorks"
+      - name: AI-assisted engineering workflows
+        keywords: "AI agents driving Zemax OpticStudio simulation and SolidWorks modeling through their APIs, and Python-based multi-body kinematic simulation of machining errors"
       - name: Experimental and engineering tools
         keywords: "Ultra-precision diamond turning lathe, Optical profilometer (LUPHOScan), Coherence scanning interferometer, Laser interferometer, Confocal microscope, Industrial cameras, Motion platforms, Piezoelectric actuators"
       - name: Technical writing
