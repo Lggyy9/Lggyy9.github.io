@@ -13,7 +13,7 @@ importance: 2
 **Keywords:** single-point diamond turning · brittle materials · microlens arrays · measurement feedback
 
 - **Research aim:** Single-crystal germanium microlens arrays are typical infrared optical functional surfaces, but the brittleness of germanium and the abrupt surface features of the array make lenslet-to-lenslet uniformity and surface integrity hard to control. This project aims at low-damage, high-uniformity ultra-precision diamond turning of such arrays by studying (i) the material-removal mechanism and the spatial distribution of machining damage on the varying-slope lenslet surfaces; (ii) the propagation of machining-system errors to lenslet form errors, and a smooth, continuous tool-servo motion strategy for high uniformity; and (iii) the relationship between tool–workpiece pose, cutting-mark distribution and the 3D surface topography of the array.
-- **Progress:** Completed the initial process implementation, achieving damage-free slow-tool-servo diamond turning of microlenses over the full area of a <111> single-crystal germanium workpiece.
+- **Progress:** Completed the initial process implementation, achieving crack-free slow-tool-servo diamond turning of microlenses over the full area of a <111> single-crystal germanium workpiece.
 - **Ongoing:** Bright stripe bands were observed in the laser-intensity images of the machined lenslets; this phenomenon is under investigation.
 
 *As the project is still in progress, many materials are not yet publicly available; they can be shown upon request.*
