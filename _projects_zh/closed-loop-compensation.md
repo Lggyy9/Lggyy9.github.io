@@ -7,8 +7,8 @@ importance: 1
 ---
 
 {% comment %}
-  Chinese version of _projects/closed-loop-compensation.md (same figures). Text approved by the owner on 2026-11-09 (review sheet 03_closed_loop_paper).
-  Captions are translations of the paper's own captions; MMOSs is rendered as 共体多反系统（MMOSs）, as the owner decided.
+  Chinese version of _projects/closed-loop-compensation.md (same figures). Approved text.
+  Captions are translations of the paper's own captions; MMOSs is rendered as 共体多反系统（MMOSs）.
 {% endcomment %}
 
 <div class="row">

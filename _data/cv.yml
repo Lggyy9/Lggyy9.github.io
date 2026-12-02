@@ -40,6 +40,10 @@ cv:
       - position: "High-Uniformity Ultra-Precision Diamond Turning of Single-Crystal Germanium Microlens Arrays"
         company: "Master’s Thesis project | Government-Funded Research Project, Sep. 2025 – Present"
         start_date: 2025-09
+        highlights:
+          - "Aims at low-damage, high-uniformity ultra-precision diamond turning of single-crystal germanium microlens arrays for infrared optics."
+          - "Completed the initial process implementation, achieving damage-free slow-tool-servo diamond turning of microlenses over the full area of a <111> single-crystal germanium workpiece."
+          - "Investigating bright stripe bands observed in the laser-intensity images of the machined lenslets."
 
       - position: "Development of a Coherence Scanning Interferometry Probe for Optical Profilometry"
         company: "Industry-Sponsored Project, Nov. 2024 – Nov. 2025"

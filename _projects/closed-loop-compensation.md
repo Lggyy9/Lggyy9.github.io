@@ -9,9 +9,8 @@ related_publications: true
 
 {% comment %}
   Full page (replaces the earlier stub with the same slug). Figures 10, 1, 2, 7, 15 and 16 of the published paper; captions are the paper's own captions
-  (cover = Fig. 10, body = Figs. 1, 2, 7, 15, 16 in paper order). In the Fig. 1 and Fig. 10 captions the abbreviations MMOSs / DMS / WFA are expanded at first use (the owner allowed this).
-  Bullets, role and keywords are the owner's approved text; "manuscript" was changed to "paper" at his request (2026-11-09).
-  PENDING-APPROVAL: "(co-first author)" appended to the Role line (drafted from his request to highlight co-first authorship); the expansion "multi-mirror optical systems (MMOSs)" in the Fig. 1 caption.
+  (cover = Fig. 10, body = Figs. 1, 2, 7, 15, 16 in paper order). In the Fig. 1 and Fig. 10 captions the abbreviations MMOSs / DMS / WFA are expanded at first use.
+  Bullets, role and keywords are the approved text.
 {% endcomment %}
 
 <div class="row">
