@@ -3,7 +3,7 @@ layout: page
 title: "High-Uniformity Ultra-Precision Diamond Turning of Single-Crystal Germanium Microlens Arrays"
 description: "Master’s thesis research on low-damage, high-uniformity ultra-precision diamond turning of single-crystal germanium microlens arrays for infrared optics."
 img: assets/img/projects/germanium-microlens-cover.png
-importance: 2
+importance: 1
 ---
 
 {% comment %} Notes for editors: work in progress with no paper yet, so there is no related_publications / cite. The design/result pair sits side by side on purpose. {% endcomment %}

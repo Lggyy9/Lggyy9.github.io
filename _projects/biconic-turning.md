@@ -1,18 +1,92 @@
 ---
 layout: page
-title: "Compensation Single-Point Diamond Turning of Large Aperture Biconic Optical Surfaces"
-description: "For the fabrication of high-precision, large-aperture biconic mirrors, the machined surface is measured with a LUPHOScan, the machining error is calculated from the measurement results, and algorithms were developed to generate a new, compensated tool path that improves surface accuracy."
-img: assets/img/projects/biconic-turning-cover.png
-importance: 4
+title: "Compensation Single-Point Diamond Turning of Large Aperture Optics"
+description: "I used measured form errors to calculate compensated tool paths for a shallow concave copper mirror and large-aperture biconic mirrors."
+img: assets/img/projects/large-aperture-optics-cover.png
+importance: 2
+_styles: >
+  #copper-mirror, #biconic-mirrors { scroll-margin-top: 5rem; }
+  .mirror-plots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; text-align: center; font-size: .95rem; }
+  .mirror-plots figure { margin: 0; }
+  .mirror-plots img[data-zoomable] { background: white; }
+  .mirror-modes { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .75rem; }
+  .mirror-scale { display: flex; align-items: center; justify-content: center; gap: .35rem; white-space: nowrap; font-size: .8rem; }
+  .mirror-scale img { width: 45%; min-width: 0; max-width: 14rem; height: .5rem; }
+  @media (max-width: 740px) {
+    .mirror-modes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .mirror-modes > :first-child { grid-column: 1 / -1; width: 50%; justify-self: center; }
+  }
+  @media (max-width: 560px) { .mirror-results { grid-template-columns: 1fr; } }
 ---
-
-{% comment %} Notes for editors: the project has no paper, so there is no related_publications / cite. This is a Liquid comment, so it is dropped at build time (an HTML comment would show up in the published page source). {% endcomment %}
 
 <div class="row">
     <div class="col-12">
-        {% include figure.liquid loading="eager" path="assets/img/projects/biconic-turning-cover.png" alt="Ultra-precision diamond-turning lathe (left) and LUPHOScan optical profilometer (right)" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid loading="eager" path="assets/img/projects/large-aperture-optics-cover.png" alt="Ultra-precision diamond-turning lathe (left) and LuphoScan optical profilometer (right)" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
+
+[Concave copper mirror](#copper-mirror) · [Biconic mirrors](#biconic-mirrors)
+
+<h2 id="copper-mirror">Concave copper mirror with a large radius of curvature</h2>
+
+**Industry-Facing Engineering Project** | Dec. 2026 | Role: Key Contributor
+
+**Keywords:** slow-tool-servo single-point diamond turning · form error decomposition · cut-to-cut repeatability · Z-axis servo tracking
+
+- Developed a compensation algorithm using LuphoScan 420 HD measurements to control the overall curvature and residual form error of a 220 mm × 180 mm concave copper mirror.
+- Designed basis functions to separate deviations from the best-fit sphere into a radial component and the first three azimuthal harmonics. Compared radial profiles and the amplitude and phase of each harmonic across cuts to assess repeatability and determine how much of each component to compensate.
+- Constructed a smooth precompensation surface using basis functions that are infinitely differentiable in the radial direction. The surface has no cusp at the mirror center, which helps the Z-axis servo track the commanded motion smoothly.
+- Calculated compensated tool paths and generated slow tool servo (STS) NC programs for the 250UPL lathe. In our best trial, compensation reduced RMSi by **74.2%**, from 89 nm to **23 nm**, below the 50 nm limit. Both concave power (PWR) readings, 1401 nm and 1384 nm, fell within the specified range of 900–1500 nm.
+
+<div class="mirror-plots mirror-modes">
+    <div>
+        <strong>Measured residual</strong>
+        {% include figure.liquid loading="lazy" path="assets/img/projects/copper-mirror-residual.png" alt="Measured deviations from the best-fit sphere" class="img-fluid rounded" zoomable=true %}
+        <div class="mirror-scale"><span>−320</span><img src="{{ '/assets/img/projects/copper-mirror-component-scale.png' | relative_url }}" alt=""><span>+320 nm</span></div>
+    </div>
+    <div>
+        <strong>Radial component</strong>
+        {% include figure.liquid loading="lazy" path="assets/img/projects/copper-mirror-radial.png" alt="Radial error with concentric bands" class="img-fluid rounded" zoomable=true %}
+        <div class="mirror-scale"><span>−180</span><img src="{{ '/assets/img/projects/copper-mirror-component-scale.png' | relative_url }}" alt=""><span>+180 nm</span></div>
+    </div>
+    <div>
+        <strong>1 cycle/rev</strong>
+        {% include figure.liquid loading="lazy" path="assets/img/projects/copper-mirror-harmonic-1.png" alt="First azimuthal harmonic with one high and one low region" class="img-fluid rounded" zoomable=true %}
+        <div class="mirror-scale"><span>−120</span><img src="{{ '/assets/img/projects/copper-mirror-component-scale.png' | relative_url }}" alt=""><span>+120 nm</span></div>
+    </div>
+    <div>
+        <strong>2 cycles/rev</strong>
+        {% include figure.liquid loading="lazy" path="assets/img/projects/copper-mirror-harmonic-2.png" alt="Second azimuthal harmonic with a saddle shape" class="img-fluid rounded" zoomable=true %}
+        <div class="mirror-scale"><span>−120</span><img src="{{ '/assets/img/projects/copper-mirror-component-scale.png' | relative_url }}" alt=""><span>+120 nm</span></div>
+    </div>
+    <div>
+        <strong>3 cycles/rev</strong>
+        {% include figure.liquid loading="lazy" path="assets/img/projects/copper-mirror-harmonic-3.png" alt="Third azimuthal harmonic with three high and three low regions" class="img-fluid rounded" zoomable=true %}
+        <div class="mirror-scale"><span>−40</span><img src="{{ '/assets/img/projects/copper-mirror-component-scale.png' | relative_url }}" alt=""><span>+40 nm</span></div>
+    </div>
+</div>
+<div class="caption">
+    Decomposition of the measured form error into a radial component and the first three azimuthal harmonics. Each map has its own color scale.
+</div>
+
+<div class="mirror-plots mirror-results">
+    <div>
+        <strong>Before compensation</strong> · RMSi 89 nm
+        {% include figure.liquid loading="lazy" path="assets/img/projects/copper-mirror-before.png" alt="Form error before compensation, with a central depression and pronounced variations around the rim" class="img-fluid rounded" zoomable=true %}
+    </div>
+    <div>
+        <strong>After compensation</strong> · RMSi 23 nm
+        {% include figure.liquid loading="lazy" path="assets/img/projects/copper-mirror-after.png" alt="Form error after compensation, with smaller variations across the mirror" class="img-fluid rounded" zoomable=true %}
+    </div>
+</div>
+<div class="mirror-scale"><span>−320</span><img src="{{ '/assets/img/projects/copper-mirror-error-scale.png' | relative_url }}" alt=""><span>+320 nm</span></div>
+<div class="caption">
+    Measured deviations from the best-fit sphere before and after STS compensation, shown on the same color scale.
+</div>
+
+---
+
+<h2 id="biconic-mirrors">Biconic mirrors</h2>
 
 **Industry-Facing Engineering Project** | Apr. 2026 – Jul. 2026 | Role: Key Contributor
 

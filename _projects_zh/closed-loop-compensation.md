@@ -3,7 +3,7 @@ layout: page
 title: "光学性能引导的共体多反系统闭环补偿制造"
 description: "面向共体多反系统（MMOSs）的光学性能引导闭环补偿制造框架：将原位波前测量、基于光线追迹的优化与单点金刚石车削刀具路径闭环联动，使系统波前像差RMS降低90%，达到衍射极限的光学性能。"
 img: assets/img/projects/closed-loop-cover.jpg
-importance: 1
+importance: 3
 ---
 
 {% comment %}

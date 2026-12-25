@@ -45,15 +45,14 @@ cv:
           - "Completed the initial process implementation, achieving crack-free slow-tool-servo diamond turning of microlenses over the full area of a <111> single-crystal germanium workpiece."
           - "Investigating bright stripe bands observed in the laser-intensity images of the machined lenslets."
 
-      - position: "Development of a Coherence Scanning Interferometry Probe for Optical Profilometry"
-        company: "Industry-Sponsored Project, Nov. 2024 – Nov. 2025"
-        start_date: 2024-11
-        end_date: 2025-11
+      - position: "Compensation Single-Point Diamond Turning of Large Aperture Optics"
+        company: "Industry-Facing Engineering Projects, Apr.–Jul. 2026 & Dec. 2026"
+        date: 2026-12
         highlights:
-          - "Developed dynamic-link libraries for instrument control and software integration, including image acquisition, scanning control, topography reconstruction, data reprocessing, and surface-roughness evaluation."
-          - "Integrated the algorithmic and software components with the probe hardware and carried out hands-on testing, contributing to the successful delivery of a functional CSI probe for an optical profilometer."
-          - "Participated in the component selection of a compact CSI probe integrating broadband illumination, piezoelectric vertical scanning, an interferometric objective, and industrial-camera acquisition, building on the laboratory's earlier hardware development."
-          - "Independently designed and conducted exploratory microsphere-assisted CSI experiments for enhanced lateral-resolution measurement and identified limitations in microsphere manipulation, experimental stability, and forward-model validation."
+          - "Developed algorithms to identify and fit form errors in biconic mirrors and a concave copper mirror from LuphoScan measurements."
+          - "Separated radial and azimuthal errors on the copper mirror and set compensation levels based on repeatability across cuts. Used basis functions with infinitely differentiable radial terms to create a smooth precompensation surface for Z-axis servo tracking."
+          - "Achieved RMSi below 30 nm on biconic mirrors. In the best trial on the copper mirror, compensation reduced RMSi by 74.2%, from 89 nm to 23 nm."
+          - "Generated compensated tool paths and NC programs. Developed the core dynamic-link libraries for biconic mirror CAM software delivered to laboratory engineers."
 
       - position: "A closed-loop compensatory manufacturing process for monolithic multi-mirror systems guided by optical performance"
         company: "Lab-Initiated Research Project, Dec. 2025 – Aug. 2026"
@@ -65,15 +64,15 @@ cv:
           - "Processed and analyzed machining, surface-metrology, and optical-performance data to evaluate the effectiveness of the compensation method. Reduced the system wavefront error RMS by 90% after compensation iteration, experimentally validating the effectiveness of the optical-performance-guided compensation framework."
           - "Consolidated the simulation and experimental results and led the preparation of the resulting co-first-author paper."
 
-      - position: "Compensation Single-Point Diamond Turning of Large Aperture Biconic Optical Surfaces"
-        company: "Industry-Facing Engineering Project, Apr. 2026 – Jul. 2026"
-        start_date: 2026-04
-        end_date: 2026-07
+      - position: "Development of a Coherence Scanning Interferometry Probe for Optical Profilometry"
+        company: "Industry-Sponsored Project, Nov. 2024 – Nov. 2025"
+        start_date: 2024-11
+        end_date: 2025-11
         highlights:
-          - "Led the diagnosis of systematic surface-form errors in the production machining of biconic optical components and established corresponding compensation strategies."
-          - "Developed feature-specific surface-error fitting algorithms for different error morphologies, enabling accurate representation of measured form errors with low fitting residuals."
-          - "Generated compensated tool paths for biconic surfaces with varying design parameters and supported their implementation in ultra-precision diamond-turning production."
-          - "Developed the core dynamic-link libraries for error-source identification, surface-error fitting, and compensated tool-path generation, which were integrated into a production-oriented software system delivered for routine use by laboratory engineers."
+          - "Developed dynamic-link libraries for instrument control and software integration, including image acquisition, scanning control, topography reconstruction, data reprocessing, and surface-roughness evaluation."
+          - "Integrated the algorithmic and software components with the probe hardware and carried out hands-on testing, contributing to the successful delivery of a functional CSI probe for an optical profilometer."
+          - "Participated in the component selection of a compact CSI probe integrating broadband illumination, piezoelectric vertical scanning, an interferometric objective, and industrial-camera acquisition, building on the laboratory's earlier hardware development."
+          - "Independently designed and conducted exploratory microsphere-assisted CSI experiments for enhanced lateral-resolution measurement and identified limitations in microsphere manipulation, experimental stability, and forward-model validation."
 
     Publications:
       - title: "A closed-loop compensatory manufacturing process for monolithic multi-mirror systems guided by optical performance"

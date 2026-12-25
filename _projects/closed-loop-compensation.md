@@ -3,7 +3,7 @@ layout: page
 title: "A closed-loop compensatory manufacturing process for monolithic multi-mirror systems guided by optical performance"
 description: "An optical-performance-guided closed-loop compensation framework for monolithic multi-mirror optical systems (MMOSs): in-situ wavefront measurement, ray-tracing-based optimization and single-point diamond-turning tool paths are linked in a closed loop, reducing the system wavefront-aberration RMS by 90% and reaching diffraction-limited performance."
 img: assets/img/projects/closed-loop-cover.jpg
-importance: 1
+importance: 3
 related_publications: true
 ---
 

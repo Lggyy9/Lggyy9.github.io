@@ -3,7 +3,7 @@ layout: page
 title: "单晶锗微透镜阵列表面完整性的高一致性超精密切削研究"
 description: "硕士学位论文课题：面向红外光学，研究单晶锗微透镜阵列的低损伤、高一致性超精密金刚石车削。"
 img: assets/img/projects/germanium-microlens-cover.png
-importance: 2
+importance: 1
 ---
 
 

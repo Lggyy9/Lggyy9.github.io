@@ -7,6 +7,7 @@ nav_order: 3
 horizontal: false
 _styles: >
   .projects .card-title { font-size: 1.4rem; line-height: 1.3; }
+  .projects a[href$="/projects/biconic-turning/"] .card-title { font-size: 1.35rem; text-wrap: balance; }
 ---
 
 <div class="projects">
